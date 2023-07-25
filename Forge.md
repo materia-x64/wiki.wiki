@@ -1,0 +1,23 @@
+## 日本
+* [造幣局](https://www.mint.go.jp/)
+
+## アメリカ合衆国
+* [アメリカ合衆国造幣局 (United States Mint)](https://www.usmint.gov/)
+
+## イギリス
+* [王立造幣局 (The Royal Mint)](https://www.royalmint.com/)
+
+## オーストラリア
+* [パース造幣局 (The Perth Mint)](https://www.perthmint.com/)
+
+## オーストリア
+* [オーストリア造幣局 (Münze Österreich AG)](http://www.austrian-mint.at/)
+
+## カナダ
+* [カナダ王室造幣局 (Royal Canadian Mint)](http://www.mint.ca/)
+
+## 中華人民共和国
+* 中国造幣公司
+
+## 南アフリカ
+* [南アフリカ共和国造幣局 (South African Mint)](http://www.samint.co.za/)
