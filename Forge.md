@@ -18,8 +18,8 @@
 ### カナダ
 * [カナダ王室造幣局 (Royal Canadian Mint)](http://www.mint.ca/)
 
-## 中華人民共和国
+### 中華人民共和国
 * 中国造幣公司
 
-## 南アフリカ
+### 南アフリカ
 * [南アフリカ共和国造幣局 (South African Mint)](http://www.samint.co.za/)
