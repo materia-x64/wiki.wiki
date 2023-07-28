@@ -17,6 +17,7 @@
 
 ### オーストリア
 * [オーストリア造幣局 (Münze Österreich AG)](http://www.austrian-mint.at/)
+  * Onlineshopあり(VISA, Master/EUR/SHIPPING:min40EUR)
 
 ### カナダ
 * [カナダ王室造幣局 (Royal Canadian Mint)](http://www.mint.ca/)
