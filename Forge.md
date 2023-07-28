@@ -8,9 +8,12 @@
 
 ### イギリス
 * [王立造幣局 (The Royal Mint)](https://www.royalmint.com/)
+  * Onlineshopあり(VISA, Master/GBP or USD)
 
 ### オーストラリア
 * [パース造幣局 (The Perth Mint)](https://www.perthmint.com/)
+  * 現地shop
+  * Onlineshopあり
 
 ### オーストリア
 * [オーストリア造幣局 (Münze Österreich AG)](http://www.austrian-mint.at/)
