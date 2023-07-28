@@ -21,6 +21,7 @@
 
 ### カナダ
 * [カナダ王室造幣局 (Royal Canadian Mint)](http://www.mint.ca/)
+  * Onlineshopあり(VISA, Master/CAD or USD)
 
 ### 中華人民共和国
 * 中国造幣公司
