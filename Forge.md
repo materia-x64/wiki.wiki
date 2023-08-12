@@ -28,3 +28,7 @@
 
 ### 南アフリカ
 * [南アフリカ共和国造幣局 (South African Mint)](http://www.samint.co.za/)
+
+## 鑑定屋さん
+* [PCGS](https://www.pcgs.com/)
+* [NGC](https://www.ngccoin.com/)
