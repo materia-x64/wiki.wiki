@@ -14,6 +14,7 @@
 * [パース造幣局 (The Perth Mint)](https://www.perthmint.com/)
   * 現地shop
   * Onlineshopあり
+* [王立オーストラリア造幣局 (Royal Australian Mint)](https://www.ramint.gov.au/)
 
 ### オーストリア
 * [オーストリア造幣局 (Münze Österreich AG)](http://www.austrian-mint.at/)
